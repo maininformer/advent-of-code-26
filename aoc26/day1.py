@@ -9,7 +9,7 @@ class Frequency(Enum):
     LEAST = "least"
 
 
-def day1(frequency: Frequency, path: str = "input.txt") -> int:
+def day1(frequency: Frequency, path: str = "input_day1.txt") -> int:
     with open(path) as f:
         numbers = [line.strip() for line in f]
 

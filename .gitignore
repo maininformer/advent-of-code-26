@@ -10,7 +10,7 @@ wheels/
 .venv
 
 # Puzzle input (Advent of Code asks users not to publish it)
-input.txt
+input*.txt
 
 # Tests hold puzzle answers
 tests/
